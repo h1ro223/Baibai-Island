@@ -1,0 +1,25 @@
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+html, body { margin: 0; background: #1b2540; color: #e8eefc; font-family: -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; touch-action: manipulation; }
+body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+header { padding: 10px 14px 0; }
+h1 { font-size: 18px; margin: 0 0 4px; }
+.sub { margin: 0; font-size: 12px; color: #a9b8d8; }
+code { background: #0e1630; padding: 1px 5px; border-radius: 4px; }
+main { display: flex; flex-wrap: wrap; gap: 12px; padding: 10px 14px 20px; align-items: flex-start; }
+.stage { flex: 1 1 520px; min-width: 0; }
+#cv { max-width: 100%; height: auto; background: #5bbd4a; border: 3px solid #0b1020; border-radius: 6px; image-rendering: pixelated; touch-action: none; cursor: grab; display: block; }
+#cv.drag { cursor: grabbing; }
+.hover { margin-top: 6px; font-size: 13px; color: #cfe0ff; min-height: 20px; font-variant-numeric: tabular-nums; }
+.panel { flex: 0 1 340px; background: #121c38; border: 1px solid #2c3b66; border-radius: 8px; padding: 10px 12px; }
+.row { margin-bottom: 8px; }
+.row label { display: flex; justify-content: space-between; font-size: 12px; color: #b9c8ea; margin-bottom: 2px; }
+.row b { color: #ffd84a; font-variant-numeric: tabular-nums; }
+input[type=range] { width: 100%; }
+.chk { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 8px; font-size: 12px; margin: 8px 0; }
+.out .lbl { font-size: 12px; color: #b9c8ea; margin-bottom: 3px; }
+textarea { width: 100%; background: #0b1226; color: #9cffb0; border: 1px solid #2c3b66; border-radius: 6px; padding: 6px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; resize: none; -webkit-user-select: text; user-select: text; }
+.btns { display: flex; gap: 8px; margin-top: 6px; }
+button { flex: 1; padding: 8px 6px; border: 1px solid #3c5190; background: #22346a; color: #fff; border-radius: 6px; font-size: 13px; }
+button:active { background: #31478c; }
+.copied { font-size: 12px; color: #9cffb0; min-height: 16px; margin-top: 4px; }
+.info { margin-top: 8px; font-size: 12px; color: #a9b8d8; line-height: 1.6; font-variant-numeric: tabular-nums; }

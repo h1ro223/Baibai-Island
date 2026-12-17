@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>帽子シミュレーター（金木シンジの顔）</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <h1>帽子シミュレーター（金木シンジの顔）</h1>
+  <p class="sub">顔をドラッグして動かす／矢印キーで0.25pxずつ（Shift＋矢印で0.05px）。数字は、ゲームの <code>HAT_FACE</code> にそのまま入れられます。</p>
+</header>
+<main>
+  <section class="stage">
+    <canvas id="cv"></canvas>
+    <div id="hover" class="hover">マウスを重ねると、体の絵（16×16）の中の座標が出ます</div>
+  </section>
+  <aside class="panel">
+    <div class="row"><label>大きさ HI（高さ）<b id="v-HI"></b></label><input id="HI" type="range" min="8" max="26" step="0.5"></div>
+    <div class="row"><label>上下 CH（あごの位置・下に行くほど大きい）<b id="v-CH"></b></label><input id="CH" type="range" min="2" max="18" step="0.25"></div>
+    <div class="row"><label>左右 DX（全部の向き・マイナスで左）<b id="v-DX"></b></label><input id="DX" type="range" min="-8" max="8" step="0.25"></div>
+    <div class="row"><label>横向きの前ずれ SX<b id="v-SX"></b></label><input id="SX" type="range" min="-3" max="6" step="0.25"></div>
+    <div class="row"><label>傾き TILT（度・左向きで時計まわり）<b id="v-TILT"></b></label><input id="TILT" type="range" min="-30" max="30" step="1"></div>
+    <div class="row"><label>拡大 ZOOM<b id="v-ZOOM"></b></label><input id="ZOOM" type="range" min="4" max="16" step="1"></div>
+    <div class="chk">
+      <label><input id="grid" type="checkbox" checked> マス目</label>
+      <label><input id="guide" type="checkbox" checked> 目印（あご・中心）</label>
+      <label><input id="smooth" type="checkbox" checked> ゲームと同じなめらかさ</label>
+      <label><input id="face" type="checkbox" checked> 顔を表示</label>
+    </div>
+    <div class="out">
+      <div class="lbl">ゲームに入れる数字</div>
+      <textarea id="out" readonly rows="2"></textarea>
+      <div class="btns"><button id="copy" type="button">コピー</button><button id="reset" type="button">最初の値に戻す</button></div>
+      <div id="copied" class="copied"></div>
+    </div>
+    <div class="info" id="info"></div>
+  </aside>
+</main>
+<script src="./script.js"></script>
+</body>
+</html>
